@@ -64,7 +64,7 @@ namespace secplus1 {
         this->door_state = DoorState::UNKNOWN;
         this->light_state = LightState::UNKNOWN;
         this->scheduler_->cancel_timeout(this->ratgdo_, TIMEOUT_WALL_PANEL_EMULATION);
-        this->wall_panel_emulation();
+                // this->wall_panel_emulation();  // disabled: 889LM present
 
         this->ratgdo_->set_timeout(45000, [this] {
             if (this->door_state == DoorState::UNKNOWN) {
